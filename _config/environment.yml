@@ -15,3 +15,12 @@ JonoM\EnvironmentAwareness\EnvironmentAwareness:
       short_label: 'PROD'
       color: '#00a651'
       description: 'Live website'
+---
+name: environment-awareness-static
+---
+SilverStripe\Control\Director:
+  rules:
+    'environment-awareness/notice': 'JonoM\EnvironmentAwareness\NoticeController'
+SilverStripe\CMS\Controllers\ContentController:
+  extensions:
+    - JonoM\EnvironmentAwareness\StaticLoaderExtension

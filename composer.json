@@ -17,6 +17,11 @@
 	"require": {
 		"silverstripe/framework": "^4.5|^5|^6"
 	},
+	"extra": {
+		"expose": [
+			"javascript"
+		]
+	},
 	"autoload": {
 		"psr-4": {
 			"JonoM\\EnvironmentAwareness\\": "src/"
